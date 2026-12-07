@@ -31,7 +31,7 @@ export default function ProfilePage() {
     if (passwords.next !== passwords.confirm) { setStatus("Your new passwords don’t match."); return; }
     setStatus("Password changes aren’t connected to an account service yet.");
   };
-  const nav = [{ icon: "grid", label: "Dashboard", href: "/profile#overview" }, { icon: "user", label: "My Profile", href: "/profile", active: true }, { icon: "laptop", label: "My IT Courses", href: "/courses" }, { icon: "box", label: "My Orders", href: "/shopping-cart" }, { icon: "heart", label: "Wishlist", href: "/islamic-shop" }, { icon: "pin", label: "Addresses", href: "/profile#address" }, { icon: "shield", label: "Security", href: "/profile#security" }];
+  const nav = [{ icon: "grid", label: "Dashboard", href: "/profile#overview" }, { icon: "user", label: "My Profile", href: "/profile", active: true }, { icon: "laptop", label: "My IT Courses", href: "/my-courses" }, { icon: "box", label: "My Orders", href: "/shopping-cart" }, { icon: "heart", label: "Wishlist", href: "/islamic-shop" }, { icon: "pin", label: "Addresses", href: "/profile#address" }, { icon: "shield", label: "Security", href: "/profile#security" }];
   return <main className={styles.page}>
     <section className={styles.hero}>
       <div className={styles.heroInner}><p className={styles.breadcrumb}><Link href="/">Home</Link><span>›</span><span>My Profile</span></p><h1>My <em>Profile</em></h1><p className={styles.subtitle}>Manage your personal information, account settings, and preferences.</p></div>
